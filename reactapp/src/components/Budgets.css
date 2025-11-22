@@ -1,0 +1,52 @@
+.budgets-container {
+   min-height: 80vh;
+  min-width: 97vw;
+  max-width: 900px;
+  margin-top: 20px;
+  background: linear-gradient(135deg, #ff6f91, #c471ed);
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  border-radius: 20px;
+}
+
+
+
+.form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.form input,
+.form select {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.form button {
+  padding: 8px 15px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background: #1d4ed8;
+}
+
+.budget-list {
+  list-style: none;
+  padding: 0;
+}
+
+.budget-list li {
+  padding: 10px;
+  border: 1px solid #eee;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  background: #fff;
+}

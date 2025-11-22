@@ -1,0 +1,106 @@
+.transactions-container {
+   min-height: 80vh;
+  min-width: 97vw;
+  max-width: 900px;
+  margin-top: 20px;
+  background: linear-gradient(135deg, #ff6f91, #c471ed);
+  padding: 20px;
+  border-radius: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-container {
+  margin-top: 20px;
+  min-height: 80vh;
+  min-width: 97vw;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form input,
+.form select,
+.form button {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.form button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background-color: #0056b3;
+}
+
+.transactions-table th,
+.transactions-table td {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+.transactions-table th {
+  color: #666;
+  font-size: 14px;
+}
+
+.transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background-color: white;
+  border-radius: 20px;
+  
+}
+
+
+.transactions-table-container {
+  max-height: 500px;
+  overflow-y: auto;
+  width: 100%;
+  border-radius: 20px;
+  background: white;
+}
+
+
+
+/* ✅ Edit Button (blue) */
+.edit-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  margin-right: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.edit-btn:hover {
+  background-color: #0056b3;
+}
+
+/* ❌ Delete Button (red) */
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: #a71d2a;
+}
+
